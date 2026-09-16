@@ -1,4 +1,4 @@
-# NexUp Tech Group
+# DotYouJee
 ### Architecting Next-Generation Digital Infrastructure & Corporate Systems
 
 NexUp Tech Group engineers high-performance software frameworks, advanced AI automation, and robust digital infrastructure. We specialize in eliminating market friction, optimizing operational logistics, and delivering deterministic system design for enterprise-scale operations.
